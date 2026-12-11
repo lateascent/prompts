@@ -1,15 +1,72 @@
 # lateascent / prompts
 
-[![prompts](https://img.shields.io/badge/prompts-17-111111)](#prompts) [![tested](https://img.shields.io/badge/each%20one-tested%20before%20posting-111111)](#prompts) [![read-only](https://img.shields.io/badge/default-read--only-111111)](#rules) [![license](https://img.shields.io/badge/license-MIT-111111)](LICENSE) [![X](https://img.shields.io/badge/follow-%40lateascent-111111?logo=x)](https://x.com/lateascent)
+![Prompts I test before I post](assets/banner.png)
+
+[![prompts](https://img.shields.io/badge/prompts-26-111111)](#prompts) [![tested](https://img.shields.io/badge/each%20one-tested%20before%20posting-111111)](#prompts) [![read-only](https://img.shields.io/badge/default-read--only-111111)](#rules) [![license](https://img.shields.io/badge/license-MIT-111111)](LICENSE) [![X](https://img.shields.io/badge/follow-%40lateascent-111111?logo=x)](https://x.com/lateascent)
 
 Copy-paste AI prompts for beginners and freelancers. I run each one on my own devices before I post about it on [X](https://x.com/lateascent).
+
+## Latest tests
+
+Same prompt, two or three AIs, recorded on my own laptop. Tap a picture for the prompt and the full result.
+
+| | |
+|:---:|:---:|
+| [![Santa over New York](assets/santa.gif)](santa-sleigh-3d.md) | [![Toy-brick train](assets/train.gif)](lego-train-build.md) |
+| **[santa-sleigh-3d](santa-sleigh-3d.md)** · 08.12<br>Opus 5.5: 26 min · Astra: 11 min | **[lego-train-build](lego-train-build.md)** · 07.12<br>Opus 5.5: 1,612 parts · Astra 6.2: 1,024 · Neon 4: 817 |
+| [![Glass folder](assets/glass-folder.gif)](glass-folder.md) | [![DESIGN.md before and after](assets/design-md.png)](design-md-test.md) |
+| **[glass-folder](glass-folder.md)** · 05.12<br>Gemini 4 Neon: 3 min · Opus 5.5: 6 min | **[design-md-test](design-md-test.md)** · 04.12<br>one file changed the whole look in 4 min |
 
 ## Prompts
 
 Tap a category, then a prompt. Copy the grey block into ChatGPT, Claude or Gemini.
 
 <details>
-<summary><b>Accounts and money</b> (4)</summary>
+<summary><b>AI builds: same prompt, different AIs</b> (4)</summary>
+<br>
+
+<details>
+<summary><b>santa-sleigh-3d</b>: Santa, 9 reindeer and New York, all in code</summary>
+
+One HTML file with three.js. I gave it to Claude Opus 5.5 and GPT-6.2-Astra at the same time.
+
+My result: Astra 11 min with a big readable Santa, Opus 26 min with the better city. [Full prompt and results](santa-sleigh-3d.md)
+
+</details>
+
+<details>
+<summary><b>lego-train-build</b>: a toy-brick train that snaps itself together</summary>
+
+ChatGPT makes the reference photo, then three AIs build it brick by brick with a live part counter.
+
+My result: Opus 5.5 1,612 parts, Astra 6.2 1,024, Neon 4 817, all in 8-9 min. [Both prompts and results](lego-train-build.md)
+
+</details>
+
+<details>
+<summary><b>glass-folder</b>: a frosted folder for your own images</summary>
+
+```
+Build one self-contained HTML file: a frosted translucent folder floating on a dark background. The folder is blue-teal glass with a visible blur, a metal paperclip on the top edge, a black binder clip on the right side and a small label on the front that says "DROP 01". When I click the folder, it opens and the files inside fan out as cards with smooth animation. Clicking again puts them back. Add a button "add my files" that lets me pick images from my computer and puts them inside the folder. Files stay in the browser, nothing is uploaded. No external libraries, no external images or fonts.
+```
+
+My result: Gemini 4 Neon 3 min, Opus 5.5 6 min, both worked first try. [Full file](glass-folder.md)
+
+</details>
+
+<details>
+<summary><b>design-md-test</b>: one DESIGN.md file, before and after</summary>
+
+Same booking-site prompt in two new Gemini chats, the second one with Google's free Atmospheric Glass DESIGN.md.
+
+My result: a whole new look in 4 minutes, but the grey labels got harder to read. [Prompt and steps](design-md-test.md)
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Accounts and money</b> (6)</summary>
 <br>
 
 <details>
@@ -57,6 +114,31 @@ Then open a new tab at sheets.new, type the table there, and add the total per m
 ```
 
 My result: 5 subscriptions, $87.23 a month, 1 failing for a month. [Full file](subscription-audit.md)
+
+</details>
+
+<details>
+<summary><b>post-quantum-check</b>: is your browser ready for post-quantum locks</summary>
+
+No prompt, 2 steps:
+
+1. Open pq.cloudflareresearch.com on any device.
+2. Desktop Chrome or Edge: F12, Security tab, refresh, look at Connection. `X25519MLKEM768` means yes.
+
+My result: 6 of 7 sites I use every day were ready. [Full file](post-quantum-check.md)
+
+</details>
+
+<details>
+<summary><b>retirement-questions</b>: 3 lines before any AI retirement prompt</summary>
+
+```
+1. Before any numbers, ask me 5 questions: my country, taxes, pension, health costs and how stable my income is.
+2. List every assumption with a % and mark which ones you guessed.
+3. Say what you can't know about me and what I should check with a local professional.
+```
+
+My result on a fake profile: Claude said retire at 60, ChatGPT said 64, neither asked a question. Not financial advice. [Full file](retirement-questions.md)
 
 </details>
 
@@ -138,8 +220,17 @@ A reader's Samsung: 320 requests to the ACR server in 24 hours. [Full file, with
 </details>
 
 <details>
-<summary><b>Windows and Mac</b> (5)</summary>
+<summary><b>Windows and Mac</b> (6)</summary>
 <br>
+
+<details>
+<summary><b>claude-hotkey-windows</b>: turn a key you never press into a Claude button</summary>
+
+A desktop shortcut plus Microsoft's free PowerToys. No code, no API key.
+
+My result: Claude pops up about 3 seconds after I press right Ctrl. [5 steps](claude-hotkey-windows.md)
+
+</details>
 
 <details>
 <summary><b>unsigned-programs-check</b>: programs on your PC with no digital signature</summary>
@@ -224,8 +315,15 @@ My result: the Claude app used 3 GB in 13 processes. [Full file](pc-audit-read-o
 </details>
 
 <details>
-<summary><b>AI agents</b> (2)</summary>
+<summary><b>AI agents</b> (3)</summary>
 <br>
+
+<details>
+<summary><b>two-ai-team</b>: Gemini plans and checks, Claude builds</summary>
+
+Paste the same prompt into both chats. You carry the messages between them. [Full prompt and steps](two-ai-team.md)
+
+</details>
 
 <details>
 <summary><b>downloads-agent-check</b>: did a web page plant instructions for your AI agent</summary>
@@ -300,10 +398,25 @@ My result: AI grammar fix scored 100% human, AI rewrite scored 100% AI. [Full fi
 
 </details>
 
+<details>
+<summary><b>Learning</b> (1)</summary>
+<br>
+
+<details>
+<summary><b>robotics-start-plan</b>: 11 free robotics courses, which 3 first</summary>
+
+Paste the list of 11 courses, ask for the 3 to start with, a 7-day plan and what to skip.
+
+My result: Python, then linear algebra, then Stanford CS223A. Skip 8 for now. [Full prompt with all 11 links](robotics-start-plan.md)
+
+</details>
+
+</details>
+
 ## Rules
 
 - Every prompt starts read-only. Anything you can't undo (deleting, paying, sending, changing settings) stays with you.
 - Never paste passwords, codes, card numbers or screenshots of them into any AI chat.
 - Each result comes from one test on my own devices. Yours will be different.
 
-New: 25.11 [2FA check](security-cleanup.md), 24.11 [workslop-check](workslop-check.md). MIT license, copy and share.
+New: 08.12 [santa-sleigh-3d](santa-sleigh-3d.md), 07.12 [lego-train-build](lego-train-build.md), 06.12 [robotics-start-plan](robotics-start-plan.md), 05.12 [glass-folder](glass-folder.md), 04.12 [design-md-test](design-md-test.md). MIT license, copy and share.
